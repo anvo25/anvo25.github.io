@@ -2,6 +2,9 @@
 ---
 
 @inproceedings{vo2026vlmsbiased,
+  tags={AI Safety, Interpretability, Multimodal, Evaluation},
+  tldr={Five frontier VLMs score only 17.05% accuracy on counterfactual images, and 75.70% of their answers are biased (e.g., counting 3 stripes on an Adidas-like logo with a 4th stripe added).},
+  group={selected},
   abbr={ICLR},
   title={Vision Language Models are Biased},
   author={Vo*, An and Nguyen*, Khai-Nguyen and Taesiri, Mohammad Reza and Dang, Vy Tuong and Nguyen, Anh Totti and Kim, Daeyoung},
@@ -9,12 +12,15 @@
   year={2026},
   html={https://arxiv.org/abs/2505.23941},
   website={https://vlmsarebiased.github.io/},
-  preview={vlmsarebiased_thumnell.png},
+  preview={vlmsarebiased_counterfactual.png},
   bibtex_show={true},
   selected={true}
 }
 
 @inproceedings{vo2025bscore,
+  tags={AI Safety, NLP},
+  tldr={LLMs can de-bias their own answers when they see their previous answers to the same question, and B-score uses this to detect biased answers and verify answers on MMLU, HLE and CSQA better than verbalized confidence.},
+  group={selected},
   abbr={ICML},
   title={B-score: Detecting biases in large language models using response history},
   author={Vo, An and Taesiri, Mohammad Reza and Kim, Daeyoung and Nguyen, Anh Totti},
@@ -28,6 +34,9 @@
 }
 
 @inproceedings{vo2026deepbias,
+  tags={AI Safety, NLP},
+  tldr={Post-training makes LLMs more biased (17.8% → 51.5% biased answers from the pretrained model to RLVR), mostly through shallow bias.},
+  group={selected},
   abbr={EMNLP},
   title={Deep and shallow biases in language models},
   author={Vo*, An and Dang*, Vy Tuong and Nguyen, Khai-Nguyen and Villa-Cueva, Emilio and Solorio†, Thamar and Nguyen†, Anh Totti and Kim†, Daeyoung},
@@ -40,6 +49,9 @@
 }
 
 @inproceedings{dang2026vmmu,
+  tags={Multimodal, Evaluation},
+  tldr={On 2.5k Vietnamese multimodal questions across 7 tasks, proprietary VLMs reach only 66% mean accuracy, and most failures come from multimodal reasoning, not OCR.},
+  group={selected},
   abbr={AACL Findings},
   title={VMMU: A Vietnamese Multitask Multimodal Understanding and Reasoning Benchmark},
   author={Dang*, Vy Tuong and Vo*, An and Villa-Cueva, Emilio and Tau, Quang and Dm, Duc and Solorio, Thamar and Kim, Daeyoung},
@@ -48,12 +60,15 @@
   html={https://arxiv.org/abs/2508.13680},
   code={https://github.com/vytuongdang/VMMU},
   website={https://vmmu-bench.github.io/},
-  preview={vmmu_thumnell.jpg},
+  preview={vmmu_examples.png},
   bibtex_show={true},
   selected={true}
 }
 
 @inproceedings{manalu2026radbench,
+  tags={Multimodal, Evaluation},
+  tldr={A benchmark of rare driving corner cases (e.g., collisions and road obstructions) that tests how well foundation VLMs describe them.},
+  group={selected},
   abbr={IV},
   title={RADBench: Evaluating Foundation VLMs for Corner Case Description on A Comprehensive Dataset},
   author={Manalu, Gabriel and Vo, An and Dm, Duc and Tau, Quang and Nguyen, Dinh Son and Hoang, Minh Son and Hwang, Hyeontaek and Lee, Jaesung and Choi, Hyojin and Tran, Tuan Phong and Kim, Daeyoung},
@@ -65,6 +80,9 @@
 }
 
 @inproceedings{do2026encomp,
+  tags={NLP},
+  tldr={A lightweight encoder prunes retrieved context for question answering, matching the strongest baseline in accuracy with 3.7× less peak memory and about 3× lower latency.},
+  group={selected},
   abbr={AACL},
   title={EnComp: Lightweight Encoder-Only Context Compression for Retrieval-Augmented Question Answering},
   author={Do, Thao and Tran, Dinh Phu and Vo, An and Kim, Seon Kwon and Kim, Daeyoung},
@@ -76,6 +94,9 @@
 }
 
 @article{vo2026treesearch,
+  tags={AutoML, Evolutionary Computation},
+  tldr={Tree search algorithms guided by training-free metrics find architectures with good accuracy and efficiency trade-offs without training any candidate network.},
+  group={other},
   abbr={SN CS},
   title={Efficient Multi-Objective Neural Architecture Search via Tree Search with Training-Free Metrics},
   author={Vo, An and Le, Nhat Minh and Luong, Ngoc Hoang},
@@ -88,6 +109,9 @@
 }
 
 @inproceedings{do2025ocr,
+  tags={NLP, Computer Vision},
+  tldr={LLM post-processing with ebook references corrects OCR of historical Vietnamese books (8.72 vs. 7.03 out of 10 for the best spell-correction model).},
+  group={selected},
   abbr={AAAI},
   title={Reference-Based Post-OCR Processing with LLM for Precise Diacritic Text in Historical Document Recognition},
   author={Do, Thao and Tran, Dinh Phu and Vo, An and Kim, Daeyoung},
@@ -101,6 +125,9 @@
 }
 
 @inproceedings{vo2024gecco,
+  tags={AutoML, Evolutionary Computation},
+  tldr={Rewarding novelty instead of accuracy keeps the search diverse, so it converges faster and finds more transferable architectures than objective-driven NAS at a lower cost.},
+  group={other},
   abbr={GECCO},
   title={Efficient Multi-Objective Neural Architecture Search via Pareto Dominance-based Novelty Search},
   author={Vo, An and Luong, Ngoc Hoang},
@@ -114,6 +141,9 @@
 }
 
 @inproceedings{le2024cec,
+  tags={AutoML, Evolutionary Computation},
+  tldr={Zero-cost proxies pick a better starting population for evolutionary NAS than random initialization.},
+  group={other},
   abbr={CEC},
   title={Zero-Cost Proxy-Based Hierarchical Initialization for Evolutionary Neural Architecture Search},
   author={Le*, Nhat Minh and Vo*, An and Luong, Ngoc Hoang},
@@ -125,6 +155,9 @@
 }
 
 @article{luong2024infosci,
+  tags={AutoML, Evolutionary Computation},
+  tldr={Low-cost proxy metrics replace expensive network training during multi-objective evolutionary NAS while still finding accurate and efficient architectures.},
+  group={other},
   abbr={Inf. Sci.},
   title={Lightweight Multi-Objective Evolutionary Neural Architecture Search with Low-Cost Proxy Metrics},
   author={Luong, Ngoc Hoang and Phan, Quan Minh and Vo, An and Pham, Tan Ngoc and Bui, Dzung Tri},
@@ -137,6 +170,9 @@
 }
 
 @inproceedings{tran2023gecco,
+  tags={AutoML, Evolutionary Computation},
+  tldr={Synaptic Flow, a training-free metric, speeds up the gene-pool optimal mixing evolutionary algorithm for NAS.},
+  group={other},
   abbr={GECCO Companion},
   title={Accelerating Gene-pool Optimal Mixing Evolutionary Algorithm for Neural Architecture Search with Synaptic Flow},
   author={Tran, Khoa Huu and Truong, Luc and Vo, An and Luong, Ngoc Hoang},
@@ -149,6 +185,9 @@
 }
 
 @article{vo2023informatica,
+  tags={AutoML, Evolutionary Computation},
+  tldr={Treating accuracy, model size, FLOPs and latency as separate objectives shows the strengths and weaknesses of each NAS problem formulation on NATS-Bench.},
+  group={other},
   abbr={Informatica},
   title={Lightweight Multi-Objective and Many-Objective Problem Formulations for Evolutionary Neural Architecture Search with the Training-Free Performance Metric Synaptic Flow},
   author={Vo, An and Pham, Tan Ngoc and Nguyen, Van Bich and Luong, Ngoc Hoang},
@@ -161,6 +200,9 @@
 }
 
 @inproceedings{vo2022soict,
+  tags={AutoML, Evolutionary Computation},
+  tldr={Synaptic Flow, computed at initialization without any training, replaces accuracy during multi-objective and many-objective evolutionary NAS and cuts the search cost.},
+  group={other},
   abbr={SoICT},
   title={Training-Free Multi-Objective and Many-Objective Evolutionary Neural Architecture Search with Synaptic Flow},
   author={Vo, An and Pham, Tan Ngoc and Nguyen, Van Bich and Luong, Ngoc Hoang},

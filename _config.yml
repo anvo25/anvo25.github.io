@@ -182,6 +182,7 @@ exclude:
   - purgecss.config.js
   - README.md
   - readme_preview/
+  - analysis/
   - vendor
 keep_files:
   - CNAME
