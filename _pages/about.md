@@ -31,5 +31,5 @@ My research focuses on AI safety for foundation models (LLMs/VLMs). Recently, I 
 3. **Recursive Self-Improvement**: AI agents that automatically discover and fix failures of foundation models, then repeat the loop on the fixed model so it keeps improving.
 
 <div style="background: var(--global-code-bg-color); border-radius: 10px; padding: 0.7rem 1rem; margin: 0.8rem 0 1rem;">
-<span style="display: inline-block; background: #e53935; color: #fff; font-size: 0.72em; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 0.12em 0.55em; border-radius: 999px; vertical-align: 0.12em; margin-right: 0.35em;">Open to internships</span> <b>I am looking for a research internship for summer 2027</b> in areas including, but not limited to, AI safety, multimodal AI and recursive self-improvement.
+🔎 <b>I am looking for a research internship for summer 2027</b> in areas including, but not limited to, AI safety, multimodal AI and recursive self-improvement.
 </div>
