@@ -1,2 +1,3 @@
 # CV content is intentionally left empty.
-# The CV page links to assets/pdf/CV_AnVo_2026-11-28.pdf instead.
+# The CV page links to assets/pdf/CV_AnVo.pdf instead.
+# To update the CV, overwrite assets/pdf/CV_AnVo.pdf (same name, so anvo.me/assets/pdf/CV_AnVo.pdf and anvo.me/cv/ never change).
