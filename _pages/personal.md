@@ -97,3 +97,8 @@ document.addEventListener("DOMContentLoaded", function () {
 <h2>communities</h2>
 
 I am a member of the [VEF 2.0](https://vef2.org/) 2026 cohort, a selective network of Vietnamese PhD students and researchers in the US. It grew out of the Vietnam Education Foundation, a US federal agency that funded Vietnamese students in US graduate programs from 2003 to 2016.
+
+<figure style="margin: 1.2rem 0;">
+  <img src="/assets/img/vef2_cohort2026.jpg" alt="VEF 2.0 Fellows, cohort 2026, at the pre-departure orientation" style="width: 100%; border-radius: 8px;" loading="lazy">
+  <figcaption style="font-size: 0.9rem; color: var(--global-text-color-light); margin-top: 0.4rem; text-align: center;">VEF 2.0 Fellows, cohort 2026, at the pre-departure orientation in June 2026. I am in the front row, in the UMich shirt.</figcaption>
+</figure>
