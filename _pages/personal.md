@@ -91,3 +91,9 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 });
 </script>
+
+<hr>
+
+<h2>communities</h2>
+
+I am a member of the [VEF 2.0](https://vef2.org/) 2026 cohort, a selective network of Vietnamese PhD students and researchers in the US. It grew out of the Vietnam Education Foundation, a US federal agency that funded Vietnamese students in US graduate programs from 2003 to 2016.
