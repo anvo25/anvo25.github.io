@@ -14,6 +14,8 @@ My full Vietnamese name is **Võ Khánh An**. Vietnamese names are written famil
 
 <h2>places i have been</h2>
 
+I was born in _Sai Gon_ but grew up mostly in _Ca Mau_, the southernmost province of Vietnam. It is famous for Ca Mau Cape, the southern tip of mainland Vietnam, a bit like the Cape of Good Hope.
+
 _Sai Gon_ &amp; _Ca Mau_ (Vietnam), _Daejeon_ (South Korea), _Abu Dhabi_ (UAE), and _Ann Arbor_ (USA) are places I have called <span style="color: var(--global-theme-color); font-weight: 500; white-space: nowrap;">home <i class="fa-solid fa-house-chimney fa-sm"></i></span>, at least for a while.
 
 I love to travel. So far I have been to 10 different countries: Vietnam, South Korea, Japan, Canada, UAE, Oman, Thailand, the US, Hungary, and Turkey. Each place has taught me a lot of lessons. In October 2026 I set foot in Europe for the first time, for EMNLP in Budapest, with a one-day stop in Istanbul on the way. A trip I will always remember.
@@ -97,3 +99,5 @@ document.addEventListener("DOMContentLoaded", function () {
 <h2>communities</h2>
 
 I am a member of the [VEF 2.0](https://vef2.org/) 2026 cohort, a selective network of Vietnamese PhD students and researchers in the US. It grew out of the Vietnam Education Foundation, a US federal agency that funded Vietnamese students in US graduate programs from 2003 to 2016.
+
+I was also a [Hyundai CMK Global Scholar](https://www.cmkfoundation-globalscholarship.org/) during my MS at KAIST. The Hyundai Motor Chung Mong-Koo Foundation started this scholarship in 2020 for outstanding graduate students from 15 countries, mostly in ASEAN. It fully funded my study and connected me with other scholars through networking programs such as summer camps and Korean culture trips.
