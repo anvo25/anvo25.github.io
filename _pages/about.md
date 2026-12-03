@@ -30,6 +30,8 @@ My research focuses on AI safety for foundation models (LLMs/VLMs). Recently, I 
 2. **Multimodal AI**: understanding when vision language models actually look at the image and when they answer from memorized knowledge instead, especially on counterfactual images ([VLMBias](https://vlmsarebiased.github.io/), ICLR 2026; [VMMU](https://vmmu-bench.github.io/), AACL 2026).
 3. **Recursive Self-Improvement**: AI agents that automatically discover failures of foundation models and correct them by editing their inner workings without harming other tasks, then repeat the loop on the corrected model so it keeps improving.
 
+In my previous life, I worked at the intersection of AutoML and evolutionary computation, on efficient neural architecture search ([GECCO 2024](https://arxiv.org/abs/2407.20656), [Information Sciences 2024](https://www.sciencedirect.com/science/article/pii/S0020025523009672)).
+
 <div style="background: var(--global-code-bg-color); border-radius: 10px; padding: 0.7rem 1rem; margin: 0.8rem 0 1rem;">
 🔎 <b>I am looking for a research internship for summer 2027</b> in areas including, but not limited to, AI safety, multimodal AI and recursive self-improvement.
 </div>
