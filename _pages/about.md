@@ -33,5 +33,5 @@ My research focuses on understanding and correcting failures of foundation model
 In my previous life, I worked on neuroevolution, using evolutionary algorithms to efficiently search for neural network architectures that balance multiple conflicting objectives (e.g., performance vs. complexity) ([GECCO 2024](https://arxiv.org/abs/2407.20656), [InfoSci 2024](https://www.sciencedirect.com/science/article/pii/S002002552301441X)). I also work on low-resource languages on the side ([AACL 2026](https://vmmu-bench.github.io/), [AAAI 2025](https://ojs.aaai.org/index.php/AAAI/article/view/35012)).
 
 <div style="background: var(--global-code-bg-color); border-radius: 10px; padding: 0.7rem 1rem; margin: 0.8rem 0 1rem;">
-🔎 <b>I am looking for a research internship for summer 2027</b> in areas including, but not limited to, <i>AI safety</i>, <i>multimodal AI</i>, and <i>self-improving AI</i>.
+🔎 <b>I am looking for a research internship for summer 2027</b> in areas including, but not limited to, <i>AI safety</i>, <i>multimodal AI</i>, and <i>recursive self-improvement</i>.
 </div>
